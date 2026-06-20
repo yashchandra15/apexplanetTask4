@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ApexPlanet Task 4 | Performance, SEO & Code Quality</title>
+
+    <meta name="description"
+        content="ApexPlanet Internship Task 4 project demonstrating SEO, Accessibility, Performance Optimization, Weather App, Todo App and Modern JavaScript Modules.">
+
+    <meta name="keywords"
+        content="HTML, CSS, JavaScript, SEO, Accessibility, Weather App, Todo App, ApexPlanet Internship">
+
+    <meta name="author" content="Yash Chandra">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:title" content="ApexPlanet Task 4 Project">
+    <meta property="og:description"
+        content="Performance, SEO, Accessibility and Code Quality Project">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="todo.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="container">
+
+            <h1>ApexPlanet Task 4</h1>
+
+            <nav aria-label="Main Navigation">
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#weather">Weather</a></li>
+                    <li><a href="#todo">Todo</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </nav>
+
+            <button
+                id="themeBtn"
+                aria-label="Toggle Dark Mode">
+
+                🌙 Dark Mode
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HOME -->
+        <section id="home">
+
+            <h2>Performance, SEO & Code Quality</h2>
+
+            <p>
+                This project demonstrates website optimization,
+                SEO improvements, accessibility features,
+                performance enhancement, and modular JavaScript architecture.
+            </p>
+
+            <img
+                src="images/banner.webp"
+                alt="Web Development Workspace"
+                loading="lazy"
+                width="800"
+                height="450">
+
+        </section>
+
+        <!-- WEATHER APP -->
+        <section id="weather">
+
+            <h2>🌤 Weather Application</h2>
+
+            <form id="weatherForm">
+
+                <label for="city">
+                    Enter City Name
+                </label>
+
+                <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="Enter city name"
+                    required>
+
+                <button type="submit">
+                    Search Weather
+                </button>
+
+            </form>
+
+            <article id="weatherResult">
+
+                <h3>Weather Information</h3>
+
+                <p>
+                    Search a city to view weather details.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- TODO APP -->
+        <section id="todo">
+
+            <h2>📝 Todo List Application</h2>
+
+            <form id="todoForm">
+
+                <label for="taskInput">
+                    Add New Task
+                </label>
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter task"
+                    required>
+
+                <button type="submit">
+                    Add Task
+                </button>
+
+            </form>
+
+            <div id="taskList">
+
+            </div>
+
+        </section>
+
+        <!-- ACCESSIBILITY -->
+        <section id="accessibility">
+
+            <h2>♿ Accessibility Features</h2>
+
+            <ul>
+                <li>Semantic HTML Structure</li>
+                <li>ARIA Labels</li>
+                <li>Keyboard Navigation</li>
+                <li>Responsive Design</li>
+                <li>Alt Text for Images</li>
+                <li>Accessible Forms</li>
+            </ul>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+
+            <h2>📧 Contact Us</h2>
+
+            <form>
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required>
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required>
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- BACK TO TOP -->
+    <button
+        id="topBtn"
+        aria-label="Back To Top">
+
+        ↑ Top
+
+    </button>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Yash Chandra | ApexPlanet Internship
+        </p>
+
+        <p>
+            Task 4 - Performance, SEO & Code Quality
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script type="module" src="main.js"></script>
+
+</body>
+
+</html>

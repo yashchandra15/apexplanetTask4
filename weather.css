@@ -1,0 +1,28 @@
+#weather article{
+    margin-top:20px;
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:10px;
+}
+
+#weather img{
+    width:80px;
+    height:80px;
+}
+
+#weather p{
+    margin:8px 0;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+input:focus{
+    border-color:#009688;
+    outline:none;
+}

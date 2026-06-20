@@ -1,0 +1,24 @@
+#todo ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+#todo ul li{
+    background:#f1f1f1;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.completed{
+    text-decoration:line-through;
+    opacity:0.6;
+}
+
+#todo button{
+    margin-left:5px;
+}
